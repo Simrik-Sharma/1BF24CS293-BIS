@@ -90,5 +90,5 @@ else:
 
 print("Best value of x:", expression(best))
 print("Maximum fitness:", fitness(best))
-print("\nRishi Kumar Chourasia | 1BF24CS253\n")
+print("\nSimrik Sharma | 1BF24CS293\n")
 
