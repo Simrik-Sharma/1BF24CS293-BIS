@@ -55,4 +55,4 @@ for _ in range(T):
 print("Best chromosome:", best)
 print("Best value of x:", int(best, 2))
 print("Maximum fitness:", fitness(best))
-print("\nRishi Kumar Chourasia | 1BF24CS253\n")
+print("\nSimrik Sharma | 1BF24CS293\n")
