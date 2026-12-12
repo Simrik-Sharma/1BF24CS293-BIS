@@ -45,4 +45,4 @@ for _ in range(T):
 print("Best x:", format(gbest[0], ".6e"))
 print("Best y:", format(gbest[1], ".6e"))
 print("Minimum fitness:", format(fitness(gbest), ".6e"))
-print("\nRishi Kumar Chourasia | 1BF24CS253\n")
+print("\nSimrik Sharma | 1BF24CS293\n")
