@@ -62,4 +62,4 @@ for t in range(T):
 
 print("Best solution:", format(best, ".6e"))
 print("Minimum fitness:", format(fitness(best), ".6e"))
-print("\nRishi Kumar Chourasia | 1BF24CS253\n")
+print("\nSimrik Sharma | 1BF24CS293\n")
