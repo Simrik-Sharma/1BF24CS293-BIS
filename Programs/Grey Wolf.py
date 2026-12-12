@@ -66,4 +66,4 @@ for _ in range(T):
 print("Total number of cells:", n*n)
 print("Best solution:", format(best, ".6f"))
 print("Minimum fitness:", format(fitness(best), ".6f"))
-print("\nRishi Kumar Chourasia | 1BF24CS253\n")
+print("\nSimrik Sharma | 1BF24CS293\n")
