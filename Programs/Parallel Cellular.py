@@ -96,5 +96,5 @@ for _ in range(T):
 print("Best path:", end=" ")
 print(*[i+1 for i in best_path], sep=" -> ")
 print("Minimum distance:", round(best_length, 4))
-print("\nRishi Kumar Chourasia | 1BF24CS253\n")
+print("\nSimrik Sharma | 1BF24CS293\n")
 
